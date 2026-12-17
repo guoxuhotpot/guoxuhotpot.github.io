@@ -1,1 +1,203 @@
-
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#8e2428" />
+    <meta name="robots" content="index,follow" />
+    <meta
+      name="google-site-verification"
+      content="uXcdlB3hHLTdQjz3wgzN3m7LKy447zBkbBfZ7YLtEKk"
+    />
+    <title>鍋序 GUO XU HOT POT</title>
+    <meta
+      name="description"
+      content="「鍋序」是嘉義民雄、中正大學旁的個人小火鍋，170 元起，多數 190。主站提供完整菜單、鍋品介紹與營業時間。"
+    />
+    <link rel="canonical" href="https://guoxuhotpot.github.io/" />
+    <meta property="og:site_name" content="鍋序" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://guoxuhotpot.github.io/" />
+    <meta property="og:title" content="鍋序 GUO XU HOT POT" />
+    <meta
+      property="og:description"
+      content="「鍋序」是嘉義民雄、中正大學旁的個人小火鍋，170 元起，多數 190。主站提供完整菜單、鍋品介紹與營業時間。"
+    />
+    <meta
+      property="og:image"
+      content="https://guoxuhotpot.github.io/guoxu-hotpot/assets/og-image.jpg"
+    />
+    <meta property="og:image:alt" content="鍋序三鍋的生鮮食材配置照" />
+    <meta property="og:locale" content="zh_TW" />
+    <link
+      rel="icon"
+      href="https://guoxuhotpot.github.io/guoxu-hotpot/assets/favicon-32.png"
+      sizes="32x32"
+      type="image/png"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="https://guoxuhotpot.github.io/guoxu-hotpot/assets/favicon-180.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://guoxuhotpot.github.io/#website",
+        "name": "鍋序",
+        "alternateName": [
+          "鍋序 GUO XU HOT POT",
+          "GUO XU HOT POT",
+          "guoxuhotpot.github.io"
+        ],
+        "url": "https://guoxuhotpot.github.io/"
+      }
+    </script>
+    <style>
+      :root {
+        --red: #8e2428;
+        --ink: #382620;
+        --cream: #faf6ec;
+        --paper: #fffdf7;
+        --on-red: #fff7e7;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+        padding: 24px 16px;
+        background: var(--cream);
+        color: var(--ink);
+        font-family: "Noto Sans TC", sans-serif;
+        line-height: 1.7;
+      }
+      main {
+        width: min(560px, 100%);
+        background: var(--paper);
+        border: 2px solid var(--ink);
+        border-radius: 10px;
+        box-shadow: 6px 6px 0 var(--red);
+        padding: clamp(28px, 6vw, 44px);
+        text-align: left;
+      }
+      .eyebrow {
+        margin: 0 0 10px;
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: var(--red);
+      }
+      h1 {
+        margin: 0 0 16px;
+        font-size: clamp(30px, 7vw, 42px);
+        font-weight: 900;
+        line-height: 1.25;
+      }
+      h1 span {
+        display: block;
+        font-size: 0.45em;
+        letter-spacing: 0.18em;
+        font-weight: 700;
+      }
+      .lead {
+        margin: 0 0 26px;
+        font-size: 16px;
+      }
+      .cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 52px;
+        padding: 12px 26px;
+        border: 2px solid var(--ink);
+        border-radius: 10px;
+        background: var(--red);
+        color: var(--on-red);
+        font-size: 17px;
+        font-weight: 900;
+        text-decoration: none;
+        box-shadow: 4px 4px 0 var(--ink);
+        transition: transform 140ms cubic-bezier(0.4, 0, 0.2, 1);
+      }
+      .cta:hover,
+      .cta:focus-visible {
+        transform: translateY(-2px);
+      }
+      .cta:active {
+        transform: translateY(2px);
+        box-shadow: 2px 2px 0 var(--ink);
+      }
+      .cta:focus-visible,
+      .links a:focus-visible {
+        outline: 3px solid var(--red);
+        outline-offset: 3px;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 22px;
+        margin: 22px 0 0;
+        padding: 0;
+        list-style: none;
+      }
+      .links a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        color: var(--red);
+        font-weight: 900;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+      .note {
+        margin: 22px 0 0;
+        font-size: 14px;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .cta {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">嘉義民雄・中正大學旁個人小火鍋</p>
+      <h1>鍋序 <span>GUO XU HOT POT</span></h1>
+      <p class="lead">
+        「鍋序」是嘉義民雄、中正大學旁的個人小火鍋，170
+        元起，多數 190，共有 16 種鍋物。完整菜單、鍋品介紹與營業時間都在主站。
+      </p>
+      <p>
+        <a class="cta" href="https://guoxuhotpot.github.io/guoxu-hotpot/"
+          >前往鍋序網站</a
+        >
+      </p>
+      <ul class="links">
+        <li>
+          <a href="https://guoxuhotpot.github.io/guoxu-hotpot/menu.html"
+            >看菜單</a
+          >
+        </li>
+        <li>
+          <a href="https://guoxuhotpot.github.io/guoxu-hotpot/visit.html"
+            >怎麼來</a
+          >
+        </li>
+      </ul>
+      <p class="note">
+        本頁是鍋序在 guoxuhotpot.github.io 根目錄的入口頁，實際店家資訊請以主站內容為準。
+      </p>
+    </main>
+  </body>
+</html>

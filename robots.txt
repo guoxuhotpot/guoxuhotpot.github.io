@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guoxuhotpot.github.io/guoxu-hotpot/sitemap.xml
